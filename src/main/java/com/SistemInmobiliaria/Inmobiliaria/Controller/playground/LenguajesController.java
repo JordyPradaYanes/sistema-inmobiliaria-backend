@@ -8,12 +8,14 @@ import java.util.List;
 @RestController
 @RequestMapping("ejemplo/lenguajes")
 public class LenguajesController {
+
     private List<String> lenguajesProgramacion = new ArrayList<>(List.of("Java","Python","JavaScript","TypeScript"));
 
     //Get- Sirve para listar todos los lenguajes
     //Endpoint: get/ejemplo/lenguajes
     @GetMapping
     public List<String> getLenguajesProgramacion(){
+        System.out.println("Jordy");
         return lenguajesProgramacion;
     }
 
